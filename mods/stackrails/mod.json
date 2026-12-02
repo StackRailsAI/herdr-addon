@@ -1,0 +1,8 @@
+{
+  "place": "right",
+  "size": 360,
+  "palette": [
+    { "title": "StackRails: open as a tab", "command": "tab.new", "args": { "name": "StackRails", "mod": "stackrails" }, "words": "policies findings governance" },
+    { "title": "StackRails: open over the window", "command": "mod.open", "args": { "name": "stackrails" }, "words": "policies findings governance" }
+  ]
+}

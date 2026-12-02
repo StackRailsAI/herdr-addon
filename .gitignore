@@ -1,0 +1,4 @@
+# Written by Herdr when it checks or loads a mod.
+jsconfig.json
+*.d.ts
+
